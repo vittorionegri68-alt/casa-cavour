@@ -191,8 +191,8 @@ function isBlogHomeLink(b) {
 // condiviso invece che in una trasformazione separata per ciascuna superficie.
 //
 // L'unico intervento di questa funzione è una rete di sicurezza: se un
-// articolo (oggi o in futuro) non ha nessun link dopo "Leggi anche" — perché
-// non esiste ancora una correlazione sensata da scrivere a mano — viene
+// articolo (oggi o in futuro) non ha nessun link dopo "Leggi anche": perché
+// non esiste ancora una correlazione sensata da scrivere a mano: viene
 // inserito un singolo bottone "Tutti gli articoli" verso #blog, con la stessa
 // etichetta del bottone "← Tutti gli articoli" già usato nel blog live quando
 // si chiude un articolo aperto. Meglio un rimando alla lista completa che

@@ -1,4 +1,4 @@
-# robots.txt — Casa Cavour
+# robots.txt: Casa Cavour
 User-agent: *
 Allow: /
 

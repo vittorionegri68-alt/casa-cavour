@@ -1,10 +1,10 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// posts.js — Articoli del blog per Casa Cavour (versione italiana)
+// posts.js: Articoli del blog per Casa Cavour (versione italiana)
 //
 // Come aggiungere un nuovo articolo:
 // 1. Copia uno dei blocchi qui sotto
 // 2. Cambia id, titolo, data, categoria, sommario e contenuto
-// 3. Salva — l'articolo appare automaticamente nella sezione Blog
+// 3. Salva, l'articolo appare automaticamente nella sezione Blog
 // ─────────────────────────────────────────────────────────────────────────────
  
 export const posts = [

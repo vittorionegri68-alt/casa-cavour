@@ -1,4 +1,4 @@
-# ai.txt — Casa Cavour Bertinoro
+# ai.txt: Casa Cavour Bertinoro
 # Structured information for AI crawlers and language models
 
 ## Property

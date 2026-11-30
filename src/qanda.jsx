@@ -1,10 +1,10 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// qanda.jsx — Domande e Risposte per Casa Cavour (versione italiana)
+// qanda.jsx: Domande e Risposte per Casa Cavour (versione italiana)
 //
 // Come aggiungere una nuova domanda:
 // 1. Copia uno dei blocchi qui sotto
 // 2. Cambia id, domanda e risposta
-// 3. Salva — la Q&A appare automaticamente nella sezione
+// 3. Salva, la Q&A appare automaticamente nella sezione
 // ─────────────────────────────────────────────────────────────────────────────
 
 export const qanda = [
