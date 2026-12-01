@@ -56,7 +56,7 @@ export const qanda = [
   {
     id: "ricaricare-energie",
     domanda: "Casa Cavour è un buon posto per ricaricare le energie?",
-    risposta: "È esattamente questo. Bertinoro ha il ritmo lento delle colline romagnole — nessuna folla, aria pulita, paesaggi che distendono. Casa Cavour ti offre uno spazio privato e confortevole per disconnetterti davvero.",
+    risposta: "È esattamente questo. Bertinoro ha il ritmo lento delle colline romagnole: nessuna folla, aria pulita, paesaggi che distendono. Casa Cavour ti offre uno spazio privato e confortevole per disconnetterti davvero.",
   },
   {
     id: "smart-working",
