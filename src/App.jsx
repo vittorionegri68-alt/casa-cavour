@@ -602,8 +602,9 @@ function Blog() {
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))", gap: "1.5rem", alignItems: "stretch" }} className="blog-grid">
             {visibili.map((post, i) => (
               <Reveal key={post.id} delay={i * 80}>
-                <div onClick={() => setAperto(post.id)}
-                  style={{ background: C.cardBg, padding: "2rem", cursor: "pointer", height: "100%", transition: "all 0.3s ease", boxShadow: C.shadow }}
+                <a href={`/post/${slugify(post.id)}.html`}
+                  onClick={e => { e.preventDefault(); setAperto(post.id); }}
+                  style={{ background: C.cardBg, padding: "2rem", cursor: "pointer", height: "100%", transition: "all 0.3s ease", boxShadow: C.shadow, display: "block", textDecoration: "none", color: "inherit" }}
                   onMouseEnter={e => { e.currentTarget.style.transform = "translateY(-4px)"; e.currentTarget.style.boxShadow = "0 12px 40px rgba(26,22,18,0.14)"; }}
                   onMouseLeave={e => { e.currentTarget.style.transform = "translateY(0)"; e.currentTarget.style.boxShadow = C.shadow; }}>
                   <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "1rem" }}>
@@ -615,7 +616,7 @@ function Blog() {
                   <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", color: C.gold, fontSize: "0.75rem", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", fontFamily: "'DM Sans',sans-serif" }}>
                     Leggi di piu <span>↗</span>
                   </div>
-                </div>
+                </a>
               </Reveal>
            ))}
           </div>
