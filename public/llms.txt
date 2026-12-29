@@ -63,5 +63,8 @@ User-agent: Amzn-User - allowed
 User-agent: GPTBot - allowed
 User-agent: ClaudeBot - allowed
 User-agent: Google-Extended - allowed
+User-agent: Applebot-Extended - allowed
 User-agent: Meta-ExternalAgent - allowed
+User-agent: MistralAI-Training - allowed
+User-agent: Amazonbot - allowed
 User-agent: CCBot - allowed
